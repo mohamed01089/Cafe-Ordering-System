@@ -1,5 +1,5 @@
 ![screenshot](https://github.com/mohamed01089/Ordering-System-for-Jessica/blob/main/images/Screenshot%202026-11-11%20234103.png)
-# Ordering System for Jessica
+# Cafe Ordering System
 ## A Cafe Like Website Displaying an ordering system
 **Website DEMO URL:** ![Link!!!](https://mohamed01089.github.io/Ordering-System-for-Jessica/)
 ### Sections
